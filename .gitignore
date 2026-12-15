@@ -1,0 +1,18 @@
+# Project documents
+DOCUMENTS/
+*.pptx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# API credentials
+api_key.py
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Environment variables
+.env

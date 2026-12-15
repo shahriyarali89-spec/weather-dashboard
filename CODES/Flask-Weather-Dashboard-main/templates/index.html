@@ -9,7 +9,7 @@
     <style>
         /* Full-screen Background */
         body {
-            background: url('static/2.jpg') no-repeat center center/cover;
+            background: url('static/2.webp') no-repeat center center/cover;
             height: 100vh;
             display: flex;
             justify-content: center;
@@ -107,6 +107,11 @@
             <input type="text" class="form-control" name="city" placeholder="Enter City Name" required>
             <button type="submit" class="btn btn-custom mt-3">Get Weather</button>
         </form>
+        {% if error %}
+        <div class="alert alert-danger mt-3">
+            {{ error }}
+        </div>
+        {% endif %}        
 
         {% if city %}
         <div class="weather-info">

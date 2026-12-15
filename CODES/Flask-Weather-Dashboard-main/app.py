@@ -27,7 +27,6 @@ def get_weather_data(city, api_key):
     url = "https://api.openweathermap.org/data/2.5/weather?q={}&units=metric&appid={}".format(city, api_key)
     response = requests.get(url)
 
-    print("Requesting URL: {}".format(url))  # Debugging
     print("Response Code: {}".format(response.status_code))  # Debugging
 
     if response.status_code == 200:
